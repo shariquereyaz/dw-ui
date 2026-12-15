@@ -180,6 +180,30 @@
     "phone": ["8791003751"],
     "img": "https://picsum.photos/seed/drsalman13/200",
     "description": "Multispeciality dental clinic in Gurugram treating facial trauma- fractures and lacerations."
+},
+{
+    "id": 14,
+    "name": "Sunrise Dental Clinic and Child Dental Care ",
+    "speciality": "Multispeciality Dentistry",
+    "rating": null,
+    "treatmentTypes": ["Facial Trauma", "Fracture & Laceration Treatment", "General Dentistry"],
+    "priceLevel": "₹₹",
+    "lat": 28.4663,
+    "lng": 77.0143,
+    "address": "Muzammil Complex,Dodhpur road , Aligarh 202001 Uttar Pradesh",
+    "phone": ["8791003751"],
+    "img": "https://picsum.photos/seed/drsalman13/200",
+    "description": "Multispeciality dental clinic in Dodhpur road",
+    "dateAdded": "2024-06-15T10:30:00Z",
+    "doctors": [
+      {
+        "name": "Dr Sumbul Jameel",
+        "speciality": "Oral and Maxillofacial Surgery",
+        "experience": 10,
+        "qualifications": ["BDS", "MDS"],
+        "availability": ["Monday", "Wednesday", "Friday"]
+      }
+    ]
 }
 
 ]
