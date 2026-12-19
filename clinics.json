@@ -204,6 +204,30 @@
         "availability": ["Monday", "Wednesday", "Friday"]
       }
     ]
+},
+{
+    "id": 15,
+    "name": "Kids and Family Dental Care",
+    "speciality": "Multispeciality Dentistry",
+    "rating": null,
+    "treatmentTypes": ["Facial Trauma", "Fracture & Laceration Treatment", "General Dentistry"],
+    "priceLevel": "₹₹",
+    "lat": 28.4663,
+    "lng": 77.0143,
+    "address": "Opp. Mamtora Public School Bithoor Road, Kalyanpur ,Kanpur 208017 Uttar Pradesh",
+    "phone": ["8102067454"],
+    "img": "https://picsum.photos/seed/drsalman13/200",
+    "description": "Multispeciality dental clinic in Bithoor Road",
+    "dateAdded": "2024-06-15T10:30:00Z",
+    "doctors": [
+      {
+        "name": " Dr. Ahmad Muzaffar",
+        "speciality": "Oral and Maxillofacial Surgery",
+        "experience": 10,
+        "qualifications": ["BDS", "MDS"],
+        "availability": ["Monday", "Wednesday", "Friday"]
+      }
+    ]
 }
 
 ]
